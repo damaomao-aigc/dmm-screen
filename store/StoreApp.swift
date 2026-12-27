@@ -226,10 +226,11 @@ private final class ScreenshotApp: NSObject, NSApplicationDelegate {
 
 @main
 private struct Main {
+    @MainActor private static let appDelegate = ScreenshotApp()
+
     @MainActor static func main() {
         let app = NSApplication.shared
-        let delegate = ScreenshotApp()
-        app.delegate = delegate
+        app.delegate = appDelegate
         app.setActivationPolicy(.accessory)
         app.run()
     }

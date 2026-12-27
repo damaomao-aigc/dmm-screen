@@ -8,7 +8,7 @@
 | 副标题 | 框选截屏，立即粘贴 |
 | Bundle ID | `com.damaomao.screenshot` |
 | Apple ID | `6852643100` |
-| 版本 | `1.1.0`（构建号 `3`） |
+| 版本 | `1.1.0`（构建号 `4`） |
 | 主要类别 | 工具（Utilities） |
 | 价格 | 免费 |
 | 隐私政策 | https://github.com/damaomao-aigc/dmm-screen/blob/main/PRIVACY.md |
@@ -37,7 +37,7 @@
 
 ## 提交进度
 
-- Apple 开发者团队 `KTY4SQWYHD` 已确认。Xcode 已使用该团队完成归档、App Store 校验和 1.1.0（构建号 3）上传；App Store Connect 已处理并关联该构建版本。
-- App Store Connect 已保存中文元数据、免费价格、175 个地区、4+ 分级、审核联系信息、隐私政策网址及“未收集数据”答复草稿。
+- Apple 开发者团队 `KTY4SQWYHD` 已确认。构建号 4 修复菜单栏代理的生命周期，已通过 Xcode 的 App Store 验证并上传 Apple；待 App Store Connect 处理后替换商店草稿中的构建号 3。
+- App Store Connect 已保存中文元数据、免费价格、175 个地区、4+ 分级、审核联系信息和隐私政策网址；内容版权字段已保存，“未收集数据”隐私答复已发布。
 - 仍需核验沙盒版在真机上的快捷键、框选、剪贴板和权限流程，并上传至少一张展示真实应用操作的 Mac 截图。
-- 仍需由负责人确认内容版权声明及隐私答复的正式发布。完成后再提交 Apple 审核。
+- 完成真机验证并上传商店截图后，再提交 Apple 审核。
