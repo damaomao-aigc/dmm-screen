@@ -5,8 +5,10 @@ project_dir="${0:A:h}"
 app_dir="$project_dir/大猫猫截屏.app"
 build_dir="$project_dir/.build"
 
-mkdir -p "$build_dir" "$app_dir/Contents/MacOS"
+mkdir -p "$build_dir" "$app_dir/Contents/MacOS" "$app_dir/Contents/Resources"
 cp "$project_dir/Info.plist" "$app_dir/Contents/Info.plist"
+cp "$project_dir/assets/AppIcon.icns" "$app_dir/Contents/Resources/AppIcon.icns"
+cp "$project_dir/assets/DamaomaoLogo.png" "$app_dir/Contents/Resources/DamaomaoLogo.png"
 
 for arch in arm64 x86_64; do
     swiftc -parse-as-library -O -target "$arch-apple-macos12.0" \

@@ -1,14 +1,18 @@
 # 大猫猫截屏
 
+<img src="assets/DamaomaoLogo.png" alt="大猫猫截屏 Logo" width="128">
+
 一个只做“框选截图 → 复制到剪贴板”的 macOS 菜单栏工具。
+
+图标参照大猫猫 VI V1.2 的产品家族视觉制作，并已获项目方确认用于本公开项目；使用范围和文件校验值见 [标志台账](assets/brand-approval.json)。
 
 ## 使用
 
-1. 从 [Releases](https://github.com/damaomao-aigc/dmm-screen/releases) 下载 DMG，打开后将“大猫猫截屏.app”拖到“Applications”，再打开应用。菜单栏会出现 🐱。也可以运行 `./build.sh` 从源码构建。
+1. 从 [Releases](https://github.com/damaomao-aigc/dmm-screen/releases) 下载 DMG，打开后将“大猫猫截屏.app”拖到“Applications”，再打开应用。菜单栏会出现大猫猫图标。也可以运行 `./build.sh` 从源码构建。
 2. 按 **Win+2**（Mac 键盘按 **⌘+2**），拖动框选区域。松开鼠标后图片进入剪贴板。
 3. 在聊天输入框按 **Win+V**（Mac 键盘按 **⌘+V**）粘贴图片。Windows 键盘的 Win 键在 Mac 上通常对应 Command。
 
-也可点菜单栏 🐱 → “截屏并复制”。按 Esc 取消截图。截图只放在剪贴板，不自动上传或保存文件。
+也可点菜单栏的大猫猫图标 → “截屏并复制”。按 Esc 取消截图。截图只放在剪贴板，不自动上传或保存文件。
 
 首次打开若 macOS 要求“屏幕录制”权限，请在“系统设置 → 隐私与安全性 → 屏幕与系统音频录制”中允许该应用，再重新打开。若 macOS 阻止打开自行构建的应用，可在访达中右键点击应用，选择“打开”。
 

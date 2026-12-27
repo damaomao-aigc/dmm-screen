@@ -1,0 +1,15 @@
+{
+  "product": "大猫猫截屏",
+  "viReference": "大猫猫文化产品视觉与使用规范 V1.2",
+  "asset": "assets/DamaomaoLogo.png",
+  "assetSha256": "2270193356db848c609b56f580bc71c336fd2ec2461c2b20167864ba65436536",
+  "assetType": "raster PNG",
+  "status": "approved",
+  "approvedDateBeijing": "2026-12-27",
+  "approvalBasis": "项目方确认截图卡片版标志，并授权发布 v1.1.0",
+  "approvedScope": [
+    "damaomao-aigc/dmm-screen public repository",
+    "大猫猫截屏 v1.1.0 application and GitHub Release"
+  ],
+  "usageNote": "本标志是本项目的新图形；大猫猫 VI 母品牌原始资产未纳入此仓库。"
+}
