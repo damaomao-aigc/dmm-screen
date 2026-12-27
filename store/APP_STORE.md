@@ -11,7 +11,7 @@
 | 版本 | `1.1.0`（构建号 `3`） |
 | 主要类别 | 工具（Utilities） |
 | 价格 | 免费 |
-| 隐私政策 | https://github.com/damaomao-aigc/dmm-screen/blob/aaf9f02/PRIVACY.md（商店草稿中暂用固定提交链接；正式发布前改为 `main` 链接） |
+| 隐私政策 | https://github.com/damaomao-aigc/dmm-screen/blob/main/PRIVACY.md |
 | 支持网址 | https://github.com/damaomao-aigc/dmm-screen/issues |
 | 营销网址 | https://github.com/damaomao-aigc/dmm-screen |
 
@@ -35,10 +35,9 @@
 
 这是一款菜单栏应用，启动后主窗口不会出现。请点击菜单栏中的大猫猫图标，选择“截屏并复制”，或按 ⌘+2 开始截屏；拖动鼠标选择区域后，截图进入剪贴板，可在任意支持图片粘贴的应用中按 ⌘+V 验证。首次截屏前需要授予系统屏幕录制权限，并重新打开应用。
 
-## 待实际核验
+## 提交进度
 
-- Apple 开发者团队 `KTY4SQWYHD` 已确认；仍需 Distribution 签名和 Mac App Store 配置文件。
-- 沙盒版在真机上的快捷键、框选、剪贴板和权限流程。
-- 用真实应用界面制作商店截图。
-- App Store Connect 中应用记录、中文元数据、免费价格、175 个地区、4+ 分级、未收集数据声明草稿已填写；隐私答复仍需发布。
-- App 审核联系信息与内容版权问题仍需填写；正式提交前确认法律声明。
+- Apple 开发者团队 `KTY4SQWYHD` 已确认。Xcode 已使用该团队完成归档、App Store 校验和 1.1.0（构建号 3）上传；App Store Connect 已处理并关联该构建版本。
+- App Store Connect 已保存中文元数据、免费价格、175 个地区、4+ 分级、审核联系信息、隐私政策网址及“未收集数据”答复草稿。
+- 仍需核验沙盒版在真机上的快捷键、框选、剪贴板和权限流程，并上传至少一张展示真实应用操作的 Mac 截图。
+- 仍需由负责人确认内容版权声明及隐私答复的正式发布。完成后再提交 Apple 审核。
