@@ -210,6 +210,7 @@ private final class ScreenshotApp: NSObject, NSApplicationDelegate {
     }
 
     private func showError(_ message: String) {
+        NSApp.activate(ignoringOtherApps: true)
         let alert = NSAlert()
         alert.messageText = "大猫猫截屏"
         alert.informativeText = message
