@@ -85,6 +85,7 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					8A02DD4338C328005A6BC889 = {
+						DevelopmentTeam = KTY4SQWYHD;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -140,6 +141,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = KTY4SQWYHD;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = store/Info.plist;
@@ -163,6 +165,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = KTY4SQWYHD;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = store/Info.plist;

@@ -7,10 +7,11 @@
 | 名称 | 大猫猫截屏 |
 | 副标题 | 框选截屏，立即粘贴 |
 | Bundle ID | `com.damaomao.screenshot` |
+| Apple ID | `6852643100` |
 | 版本 | `1.1.0`（构建号 `3`） |
 | 主要类别 | 工具（Utilities） |
 | 价格 | 免费 |
-| 隐私政策 | https://github.com/damaomao-aigc/dmm-screen/blob/main/PRIVACY.md |
+| 隐私政策 | https://github.com/damaomao-aigc/dmm-screen/blob/aaf9f02/PRIVACY.md（商店草稿中暂用固定提交链接；正式发布前改为 `main` 链接） |
 | 支持网址 | https://github.com/damaomao-aigc/dmm-screen/issues |
 | 营销网址 | https://github.com/damaomao-aigc/dmm-screen |
 
@@ -36,7 +37,8 @@
 
 ## 待实际核验
 
-- Xcode 开发者团队、Distribution 证书和 Mac App Store 配置文件。
+- Apple 开发者团队 `KTY4SQWYHD` 已确认；仍需 Distribution 签名和 Mac App Store 配置文件。
 - 沙盒版在真机上的快捷键、框选、剪贴板和权限流程。
 - 用真实应用界面制作商店截图。
-- App Store Connect 的隐私问卷、年龄分级和应用记录。
+- App Store Connect 中应用记录、中文元数据、免费价格、175 个地区、4+ 分级、未收集数据声明草稿已填写；隐私答复仍需发布。
+- App 审核联系信息与内容版权问题仍需填写；正式提交前确认法律声明。
