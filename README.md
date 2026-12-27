@@ -18,6 +18,12 @@
 
 发布包使用本地临时签名，尚未经过 Apple 公证。首次打开下载的应用时，macOS 可能要求你在“系统设置 → 隐私与安全性”中允许打开。
 
+## Mac App Store 版
+
+`DamaomaoScreenshotStore.xcodeproj` 是采用 App Sandbox 和 ScreenCaptureKit 的商店版工程，支持 macOS 15.2 及更新版本。它与上面的 DMG 构建脚本独立。上架资料草稿见 [store/APP_STORE.md](store/APP_STORE.md)，隐私说明见 [PRIVACY.md](PRIVACY.md)。
+
+打开 Xcode 工程，选择 `DamaomaoScreenshot` scheme，在 Signing & Capabilities 中选择自己的开发者团队后归档并分发至 App Store Connect。`project.yml` 是可选的 XcodeGen 工程配置；修改它后运行 `xcodegen generate` 同步工程。
+
 ## 从源码构建
 
 需要 macOS 12 或更新版本及 Xcode 命令行工具。在项目目录执行 `./build.sh`，会生成支持 Apple 芯片和 Intel 芯片的 `大猫猫截屏.app`。
