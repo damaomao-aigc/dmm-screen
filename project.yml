@@ -1,0 +1,28 @@
+name: DamaomaoScreenshotStore
+options:
+  bundleIdPrefix: com.damaomao
+  deploymentTarget:
+    macOS: "15.2"
+targets:
+  DamaomaoScreenshot:
+    type: application
+    platform: macOS
+    sources:
+      - path: store/StoreApp.swift
+      - path: assets/DamaomaoLogo.png
+        buildPhase: resources
+      - path: assets/AppIcon.icns
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.damaomao.screenshot
+        PRODUCT_NAME: DamaomaoScreenshot
+        INFOPLIST_FILE: store/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: store/Store.entitlements
+        MARKETING_VERSION: "1.1.0"
+        CURRENT_PROJECT_VERSION: "3"
+        SWIFT_VERSION: "6.0"
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
