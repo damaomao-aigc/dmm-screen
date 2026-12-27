@@ -7,7 +7,7 @@ project_dir="${0:A:h}"
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$project_dir/Info.plist")"
 dist_dir="$project_dir/dist"
 stage_dir="$(mktemp -d "$project_dir/.build/dmg-stage.XXXXXX")"
-dmg_path="$dist_dir/大猫猫截屏-$version.dmg"
+dmg_path="$dist_dir/dmm-screen-$version.dmg"
 trap 'rm -rf "$stage_dir"' EXIT
 
 mkdir -p "$dist_dir"
