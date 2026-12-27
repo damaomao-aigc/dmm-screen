@@ -12,14 +12,7 @@ final class ScreenshotApp: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        if let logoURL = Bundle.main.url(forResource: "DamaomaoLogo", withExtension: "png"),
-           let logo = NSImage(contentsOf: logoURL) {
-            logo.size = NSSize(width: 18, height: 18)
-            item.button?.image = logo
-            item.button?.imagePosition = .imageOnly
-        } else {
-            item.button?.title = "🐱"
-        }
+        item.button?.title = "🐱"
         item.button?.toolTip = "大猫猫截屏"
 
         let menu = NSMenu()
